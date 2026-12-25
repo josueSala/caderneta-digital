@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caderneta Digital | Coordenador de Turno</title><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<div id="login-screen" class="login-screen">
+  <div class="login-art"><div class="brand-mark">CD</div><p class="eyebrow">GESTÃO ESCOLAR</p><h1>Caderneta Digital</h1><p>Uma escola organizada começa com informação clara.</p><div class="login-foot">Registo • Acompanhamento • Responsabilidade</div></div>
+  <form id="login-form" class="login-card"><div class="brand-mini">CD <span>Caderneta Digital</span></div><h2>Bem-vindo</h2><p class="muted">Entre com a sua conta de demonstração.</p>
+    <label>Utilizador<input name="username" autocomplete="username" required placeholder="Ex.: coordenador"></label>
+    <label>Palavra-passe<input name="password" type="password" autocomplete="current-password" required placeholder="Introduza a palavra-passe"></label>
+    <button class="btn primary full">Entrar no sistema <span>→</span></button><div id="login-message" class="notice"></div>
+    <div class="demo-credentials"><b>Contas de demonstração</b><small>admin / admin123</small><small>coordenador / coord123</small><small>direccao / dir123</small></div>
+  </form>
+</div>
+<div id="app-shell" class="shell hidden">
+  <aside class="sidebar"><div class="brand"><div class="brand-mark small">CD</div><div><b>Caderneta</b><small>Digital Escolar</small></div></div>
+  <div class="nav-label">MENU PRINCIPAL</div><nav id="navigation">
+    <button data-page="dashboard" class="nav-item active">▦ <span>Dashboard</span></button>
+    <button data-page="students" class="nav-item">♙ <span>Estudantes</span></button>
+    <button data-page="classes" class="nav-item">▤ <span>Turmas</span></button>
+    <button data-page="incidents" class="nav-item">⚑ <span>Ocorrências</span></button>
+    <button data-page="measures" class="nav-item">✓ <span>Medidas aplicadas</span></button>
+  </nav><div class="sidebar-bottom"><div class="school-badge">✦ <span>Ambiente académico<br><small>MVP • Dados fictícios</small></span></div><button id="logout" class="nav-item logout">↪ <span>Terminar sessão</span></button></div></aside>
+  <main class="main"><header class="topbar"><div><span class="eyebrow">PAINEL DE CONTROLO</span><h2 id="page-title">Dashboard</h2></div><div class="user-chip"><div class="avatar">CT</div><div><b id="user-name">Coordenador</b><small id="user-role">Coordenador de Turno</small></div><span class="online-dot"></span></div></header>
+  <div id="content" class="content"></div><div id="toast" class="toast"></div></main>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-card"><button id="modal-close" class="close">×</button><div id="modal-content"></div></div></div>
+<script src="js/api.js"></script><script src="js/ui.js"></script><script src="js/app.js"></script>
+</body></html>
