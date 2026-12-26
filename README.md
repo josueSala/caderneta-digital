@@ -17,8 +17,8 @@ O sistema permitirá gerir alunos, turmas, ocorrências, medidas aplicadas e con
 
 ## 3. Membros do grupo
 
-- Pedro Moreira Nzongo Trezor — 20243947
 - Josué Sala — 20241892
+- Pedro Moreira Nzongo Trezor — 20243947
 - Jeremias Longuenda — 
 
 ## 4. Tecnologias e ferramentas
